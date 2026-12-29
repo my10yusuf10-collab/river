@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0c3337"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icons/icon-192.png"><title>Kalimantan River Rush</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<canvas id="game"></canvas>
+<div id="hud"><div class="brand"> <span class="mark">◈</span><span>RIVER RUSH <small>KALIMANTAN EDITION</small></span></div><div class="stats"><span id="distance">0 m</span><span id="speed">0 km/j</span><span id="score">0 pts</span></div></div>
+<section id="home" class="screen"><div class="panel hero"><div class="eyebrow">PETUALANGAN SUNGAI NUSANTARA</div><h1>KALIMANTAN<br><em>RIVER RUSH</em></h1><p>Kemudikan perahu menyusuri sungai tropis Kalimantan. Hindari kayu hanyut, batu, dan arus deras.</p><div class="mapselect"><button class="map active" data-map="mahakam"><b>SUNGAI MAHAKAM</b><small>Kalimantan Timur · rawa & hutan hujan</small></button><button class="map" data-map="kapuas"><b>SUNGAI KAPUAS</b><small>Kalimantan Barat · sungai terpanjang</small></button><button class="map" data-map="kahayan"><b>SUNGAI KAHAYAN</b><small>Kalimantan Tengah · rimba & permukiman</small></button></div><button id="start" class="primary">MULAI BERLAYAR <span>➜</span></button><div class="homebottom"><span>V 1.0.0 · OFFLINE READY</span><button id="settingsHome">⚙ PENGATURAN</button></div></div></section>
+<section id="settings" class="screen hidden"><div class="panel settingspanel"><header><div><div class="eyebrow">KONFIGURASI PENGALAMAN</div><h2>Pengaturan</h2></div><button class="close" id="closeSettings">✕</button></header><div class="settingsgrid">
+<label>Grafis<select id="quality"><option value="low">Hemat / Low</option><option value="medium" selected>Seimbang / Medium</option><option value="high">Ultra / High</option></select></label>
+<label>Target FPS<select id="fps"><option>30</option><option selected>60</option><option>90</option><option>120</option></select></label>
+<label>Bahasa<select id="language"><option value="id">Bahasa Indonesia</option><option value="en">English</option></select></label>
+<label>Perahu<select id="boat"><option value="traditional">Jukung Kayu</option><option value="longboat">Longboat Dayak</option><option value="modern">Speedboat</option></select></label>
+<label>Kontrol<select id="control"><option value="touch">Sentuh / Drag</option><option value="buttons">Tombol kiri-kanan</option></select></label>
+<label>Efek visual<select id="effects"><option value="on">Aktif</option><option value="off">Minimal</option></select></label>
+<label class="toggle">Suara lingkungan <input id="sound" type="checkbox" checked></label>
+<label class="toggle">Getaran <input id="vibration" type="checkbox" checked></label>
+<label class="toggle">Bayangan dinamis <input id="shadows" type="checkbox" checked></label>
+<label class="toggle">Kamera mengikuti perahu <input id="camera" type="checkbox" checked></label>
+</div><p class="hint">Tips: pilih grafis Low pada HP kelas entry-level. Orientasi landscape digunakan saat game berjalan; dukungan penguncian bergantung browser/perangkat.</p><button class="primary" id="saveSettings">SIMPAN PENGATURAN</button></div></section>
+<section id="pause" class="screen hidden"><div class="panel pausepanel"><div class="eyebrow">PERJALANAN DIJEDA</div><h2>Istirahat sejenak?</h2><button class="primary" id="resume">LANJUTKAN</button><button class="secondary" id="restart">ULANGI PERJALANAN</button><button class="secondary" id="menu">MENU UTAMA</button></div></section>
+<div id="controls" class="hidden"><button id="left" class="steer">◀</button><button id="right" class="steer">▶</button><button id="pauseBtn">Ⅱ</button><div id="touchHint">GESER KIRI / KANAN UNTUK BELOK</div></div>
+<div id="crash" class="hidden">⚡ TERKENA TABRAKAN <small>Kurangi kecepatan dan cari jalur aman</small></div>
+</main><script src="game.js"></script></body></html>
